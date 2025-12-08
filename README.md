@@ -1,3 +1,3 @@
 # mongodb-project
 
-Projeto de graduação para criação de um banco de dados não relacional de uma plataforma digital de música
+A aplicação é uma plataforma de música simples, contendo informações essenciais sobre os elementos fundamentais de uma plataforma do tipo organizadas em um banco de dados não relacional (NoSQL), neste caso, o MongoDB. 
